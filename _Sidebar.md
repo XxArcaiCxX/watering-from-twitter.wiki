@@ -12,4 +12,4 @@
 * [State of Development: InterGitDoc](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/State-of-Development:-InterGitDoc)
 
 **Problems Encountered During Development**
-* [State of Development: Arduino](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/Problems-encountered-during-the-development)
+* [Problems Encountered During Development](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/Problems-encountered-during-the-development)
