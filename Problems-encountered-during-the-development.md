@@ -1,7 +1,7 @@
 # Problems encountered during the development
 
 ## Fixed
-### Proxy Serveer
+### Proxy Server
 Our Arduino cannot establish a connection as the Hardware our group has is not compatible with the libraries given by the teachers.
 
 ### Twitter
