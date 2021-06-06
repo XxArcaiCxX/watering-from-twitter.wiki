@@ -13,3 +13,10 @@
 
 **Problems Encountered During Development**
 * [Problems](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/Problems-encountered-during-the-development)
+
+**Components**
+
+* [Arduino](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/Arduino)
+* [Android](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/Android)
+* [Raspberry Pi](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/Raspberry-Pi)
+* [InterGitDoc](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/InterGitDoc)
