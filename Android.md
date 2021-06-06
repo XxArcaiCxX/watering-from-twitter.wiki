@@ -1,6 +1,6 @@
 The Android app is, besides Twitter, the only way the user can see the information of the plant as it collects the plants' status from the Firebase:
 
-![Photo of the system and the plant](https://github.com/XxArcaiCxX/watering-from-twitter/blob/main/images/Android3.png)
+<img src="https://github.com/XxArcaiCxX/watering-from-twitter/blob/main/images/Android3.png" width="400">
 
 This app also sends changes to the thresholds and actuators:
 
