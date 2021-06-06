@@ -2,6 +2,8 @@
 
 * [Home](https://github.com/XxArcaiCxX/watering-from-twitter/wiki)
 
+* [Timeline Expectation](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/Expected-Timeline)
+
 **State of Development (9th May)**
 
 * [State of Development: Arduino](https://github.com/XxArcaiCxX/watering-from-twitter/wiki/State-of-Development:-Arduino)
