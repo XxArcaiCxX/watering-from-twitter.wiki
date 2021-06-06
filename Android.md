@@ -4,8 +4,6 @@ The Android app is, besides Twitter, the only way the user can see the informati
 
 This app also sends changes to the thresholds and actuators:
 
-![Photo of the system and the plant](https://github.com/XxArcaiCxX/watering-from-twitter/blob/main/images/Android4.png)
+<img src="https://github.com/XxArcaiCxX/watering-from-twitter/blob/main/images/Android4.png" width="480">
 
-![Photo of the system and the plant](https://github.com/XxArcaiCxX/watering-from-twitter/blob/main/images/Android5.png)
-
-<img src="https://github.com/XxArcaiCxX/watering-from-twitter/blob/main/images/Android4.png" width="320">
+<img src="https://github.com/XxArcaiCxX/watering-from-twitter/blob/main/images/Android5.png" width="480">
